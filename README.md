@@ -1,4 +1,4 @@
-# Future_Sales_Prediction_with_AI
+# Future_Sales_Prediction
 
 **Project Overview** : This is a time series model to forecast the number of airline passengers for future months. This project provides a comprehensive, step-by-step guide to time series analysis, from data decomposition and stationarity testing to building and evaluating ARIMA and SARIMA models.
 
